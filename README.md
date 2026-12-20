@@ -1,6 +1,6 @@
-# Plant-Based Fitness & Nutrition Coaching Site
+# Proper Gainz — Plant-Based Coaching by Edwin Herrera
 
-A single-page marketing and booking site for a vegetarian/vegan strength nutrition and training coaching business. Live at the project's GitHub Pages / static hosting deployment.
+Website for Proper Gainz, the plant-based nutrition and strength training coaching practice of Edwin Herrera in Durham, UK. Live at https://elecu.github.io/propergainz/
 
 ## What it does
 
