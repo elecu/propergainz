@@ -662,6 +662,10 @@
             white-space: pre-line;
         }
 
+        .founding-rate:empty {
+            display: none;
+        }
+
         .founding-rate {
             max-width: 760px;
             margin: 2rem auto 0;
@@ -1024,37 +1028,33 @@
     <!-- Pricing Section -->
     <section id="pricing">
         <h2 id="pricing-title">Coaching Options</h2>
-        <p class="founding-rate" id="founding-rate">Founding client rate — a limited number of founding places are available at the introductory rate, held for six months. Standard prices apply from the sixth month.</p>
+        <p class="founding-rate" id="founding-rate"></p>
         <div class="pricing-grid">
             <div class="price-card">
                 <h3 id="price1-title">Nutrition Plan
 Only</h3>
-                <div class="price" id="price1-amount">£50</div>
+                <div class="price" id="price1-amount">£45</div>
                 <div class="price-description" id="price1-desc">Comprehensive analysis of your lifestyle and goals, plus your first fully customised plant-based meal plans.
-Standard price: £65 initial, then £50/month for ongoing support.
-Founding client rate: £50 initial, then £40/month.</div>
+(£40/month for ongoing support).</div>
             </div>
             <div class="price-card">
                 <h3 id="price-routine-title">Training Programme Only</h3>
                 <div class="price" id="price-routine-amount">£35</div>
                 <div class="price-description" id="price-routine-desc">Customised workout routines built for your goals and equipment. Progressive overload structured based on your objectives — tracked via Repstack (optional).
-Standard price: £45 initial, then £39/month for ongoing support.
-Founding client rate: £35 initial, then £30/month.</div>
+(£30/month for ongoing support).</div>
                 <div class="price-note" id="price-routine-note">*Does not include in-gym sessions or form checks.</div>
             </div>
             <div class="price-card">
-                <h3 id="price2-title">Full Programme (Nutrition + Training) — Recommended</h3>
+                <h3 id="price2-title">Full Programme (Nutrition + Training)</h3>
                 <div class="price" id="price2-amount">£65</div>
                 <div class="price-description" id="price2-desc">The complete package: Tailored nutrition plus a fully structured workout routine designed for your metrics.
-Standard price: £85 initial, then £69/month for ongoing support.
-Founding client rate: £65 initial, then £55/month.</div>
+(£55/month for ongoing support).</div>
             </div>
             <div class="price-card">
                 <h3 id="price3-title">3-Phase Periodisation Bundle (Full Programme)</h3>
-                <div class="price" id="price3-amount">£165</div>
+                <div class="price" id="price3-amount">£145</div>
                 <div class="price-description" id="price3-desc">Pre-pay for the complete 12-week transformation block (Nutrition + Training). Includes initial setup and two monthly updates.
-Standard price: £225.
-Founding client rate: £165 (save £60).</div>
+(Standard total: £175, save £30)</div>
             </div>
         </div>
     </section>
@@ -1144,20 +1144,20 @@ Founding client rate: £165 (save £60).</div>
                 'service3-title': 'Exclusively for Vegetarians & Vegans',
                 'service3-desc': 'Specialised coaching exclusively for plant-based fitness. Optimise your body composition, strength, and health without compromise.',
                 'pricing-title': 'Coaching Options',
-                'founding-rate': 'Founding client rate — a limited number of founding places are available at the introductory rate, held for six months. Standard prices apply from the sixth month.',
+                'founding-rate': '',
                 'price1-title': 'Nutrition Plan\nOnly',
-                'price1-amount': '£50',
-                'price1-desc': 'Comprehensive analysis of your lifestyle and goals, plus your first fully customised plant-based meal plans.\nStandard price: £65 initial, then £50/month for ongoing support.\nFounding client rate: £50 initial, then £40/month.',
+                'price1-amount': '£45',
+                'price1-desc': 'Comprehensive analysis of your lifestyle and goals, plus your first fully customised plant-based meal plans.\n(£40/month for ongoing support).',
                 'price-routine-title': 'Training Programme Only',
                 'price-routine-amount': '£35',
-                'price-routine-desc': 'Customised workout routines built for your goals and equipment. Progressive overload structured based on your objectives — tracked via Repstack (optional).\nStandard price: £45 initial, then £39/month for ongoing support.\nFounding client rate: £35 initial, then £30/month.',
+                'price-routine-desc': 'Customised workout routines built for your goals and equipment. Progressive overload structured based on your objectives — tracked via Repstack (optional).\n(£30/month for ongoing support).',
                 'price-routine-note': '*Does not include in-gym sessions or form checks.',
-                'price2-title': 'Full Programme (Nutrition + Training) — Recommended',
+                'price2-title': 'Full Programme (Nutrition + Training)',
                 'price2-amount': '£65',
-                'price2-desc': 'The complete package: Tailored nutrition plus a fully structured workout routine designed for your metrics.\nStandard price: £85 initial, then £69/month for ongoing support.\nFounding client rate: £65 initial, then £55/month.',
+                'price2-desc': 'The complete package: Tailored nutrition plus a fully structured workout routine designed for your metrics.\n(£55/month for ongoing support).',
                 'price3-title': '3-Phase Periodisation Bundle (Full Programme)',
-                'price3-amount': '£165',
-                'price3-desc': 'Pre-pay for the complete 12-week transformation block (Nutrition + Training). Includes initial setup and two monthly updates.\nStandard price: £225.\nFounding client rate: £165 (save £60).',
+                'price3-amount': '£145',
+                'price3-desc': 'Pre-pay for the complete 12-week transformation block (Nutrition + Training). Includes initial setup and two monthly updates.\n(Standard total: £175, save £30)',
                 'apps-intro-title': 'Tools My Clients Use',
                 'apps-intro-desc': 'Both apps are free for everyone. If we work together, they are integrated into your coaching plan.',
                 'repstack-desc': 'Built for bodybuilders — log workouts by muscle group, exercise type, and intensity zone. Track your progress, spot patterns, and ditch the static notebook. No install needed, runs right in your browser.',
